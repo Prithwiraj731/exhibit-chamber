@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Exhibit Chamber | Forensic Learning Desk</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+  <img src="logo.png" alt="The Exhibit Chamber logo" class="logo-img">
+  <div class="logo-text">
+    <span class="logo-title">The Exhibit Chamber</span>
+    <span class="logo-subtitle">Forensic Science · YouTube Lessons</span>
+  </div>
+</div>
+
+
+      <nav class="nav" id="mainNav">
+        <a href="#hero">Desk</a>
+        <a href="#tracks">Case tracks</a>
+        <a href="#videos">Video exhibits</a>
+        <a href="#notes">Field notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO / DESK -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="tagline-small">Forensic learning desk</p>
+        <h1>From crime scene sketch to court exhibit.</h1>
+        <p class="hero-text">
+          A home for <strong>The Exhibit Chamber</strong>—short YouTube lessons
+          that break down evidence, lab work, and courtroom presentation in plain language.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="https://www.youtube.com/@TheExhibitChamber/videos" target="_blank" rel="noopener">
+            Open YouTube channel
+          </a>
+          <button class="btn outline" id="scrollTracks">Browse case tracks</button>
+        </div>
+
+        <div class="hero-strip">
+          <span class="label">Focus areas</span>
+          <span>Crime Scene</span>
+          <span>Trace & Impressions</span>
+          <span>Biological Evidence</span>
+          <span>Digital & Cyber</span>
+        </div>
+      </div>
+
+      <aside class="hero-board">
+        <div class="board-title">Case file: Channel overview</div>
+        <div class="board-row">
+          <div class="board-field">
+            <span class="field-label">Platform</span>
+            <span class="field-value">YouTube short lessons</span>
+          </div>
+          <div class="board-field">
+            <span class="field-label">Audience</span>
+            <span class="field-value">Students · Aspirants · Curious minds</span>
+          </div>
+        </div>
+        <div class="board-row">
+          <div class="board-field">
+            <span class="field-label">Tone</span>
+            <span class="field-value">Simple, visual, exam‑friendly</span>
+          </div>
+          <div class="board-field">
+            <span class="field-label">Primary theme</span>
+            <span class="field-value">Scientific method behind justice</span>
+          </div>
+        </div>
+        <p class="board-note">
+          Use this site to treat each video like an exhibit: log it, annotate it, and connect it
+          to core forensic principles.
+        </p>
+        <div class="evidence-tags">
+          <span class="ev-tag">Evidence log</span>
+          <span class="ev-tag">Lab notebook</span>
+          <span class="ev-tag">Court bundle</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CASE TRACKS -->
+  <section class="section" id="tracks">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Case tracks</h2>
+        <p>Organise the channel into simple routes—from first responder actions to expert testimony. [Student‑friendly]</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="case-card">
+          <span class="card-tab">Track 01</span>
+          <h3>Crime Scene Basics</h3>
+          <p>
+            Entry, safety, documentation, and initial search patterns—built around real scenes and
+            common mistakes.
+          </p>
+          <ul>
+            <li>Scene security and walk‑through</li>
+            <li>Notes, sketches, and photo logs</li>
+            <li>Evidence numbering and flags</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <span class="card-tab">Track 02</span>
+          <h3>Trace & Impressions</h3>
+          <p>
+            Fibres, glass, soil, shoeprints, tyre marks—how “small” evidence becomes big in court.
+          </p>
+          <ul>
+            <li>Locard’s exchange principle</li>
+            <li>Dusting, lifting, casting</li>
+            <li>Comparison microscopy basics</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <span class="card-tab">Track 03</span>
+          <h3>Biological Evidence</h3>
+          <p>
+            Blood, body fluids, DNA, and contamination control from the scene to the lab bench.
+          </p>
+          <ul>
+            <li>Presumptive and confirmatory tests</li>
+            <li>Packaging and storage</li>
+            <li>Interpretation and reporting</li>
+          </ul>
+        </article>
+
+        <article class="case-card">
+          <span class="card-tab">Track 04</span>
+          <h3>Digital & Cyber</h3>
+          <p>
+            Devices, metadata, screenshots, and logs used in modern investigations and cyber cases.
+          </p>
+          <ul>
+            <li>Seizing and imaging devices</li>
+            <li>Basic artefact types</li>
+            <li>Presenting findings for non‑tech courts</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO EXHIBITS -->
+  <section class="section alt" id="videos">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Video exhibit room</h2>
+        <p>Each card links directly to a YouTube lesson from The Exhibit Chamber channel.</p>
+      </div>
+
+      <div class="cards-grid video-grid">
+        <!-- Replace video IDs with specific videos from the channel as you like -->
+        <article class="video-card">
+          <div class="video-label">Exhibit A</div>
+          <h3>7 Principles of Forensic Science</h3>
+          <p class="video-desc">
+            Learn how these principles are applied in real-life cases and why they are crucial to uncovering the truth.
+          </p>
+          <a
+            class="video-link"
+            href="https://youtu.be/nqRyp7KmvGs?si=Ss0mLPVOGJaT8-rT"
+            target="_blank"
+            rel="noopener"
+          >
+            Open on YouTube →
+          </a>
+        </article>
+
+        <article class="video-card">
+          <div class="video-label">Exhibit B</div>
+          <h3>Narco Analysis</h3>
+          <p class="video-desc">
+            From its mysterious beginnings in 1920s Texas, to its use in modern-day Indian investigations like the Arushi Talwar murder case and the 2008 Mumbai attacks, this video explores how Narco Analysis evolved into a forensic tool that blurs the lines between science, psychology, and law.
+          </p>
+          <a
+            class="video-link"
+            href="https://youtu.be/yRhQyYxhBXQ?si=8cZBeQYzxYTvZ7p6"
+            target="_blank"
+            rel="noopener"
+          >
+            Open on YouTube →
+          </a>
+        </article>
+
+        <article class="video-card">
+          <div class="video-label">Exhibit C</div>
+          <h3>Brain Fingerprinting</h3>
+          <p class="video-desc">
+            From real criminal cases to the science behind brainwaves, this is the future of forensic science — where your mind becomes the ultimate witness.
+          </p>
+          <a
+            class="video-link"
+            href="https://youtu.be/XyNALeip3zk?si=kluz6JDYjIaXx3TL"
+            target="_blank"
+            rel="noopener"
+          >
+            Open on YouTube →
+          </a>
+        </article>
+      </div>
+
+      <div class="center-cta">
+        <a
+          class="btn primary"
+          href="https://www.youtube.com/@TheExhibitChamber/videos"
+          target="_blank"
+          rel="noopener"
+        >
+          View full video shelf on YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD NOTES -->
+  <section class="section" id="notes">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Field notes & definitions</h2>
+        <p>Use this section as a quick glossary while watching the channel.</p>
+      </div>
+
+      <div class="notes-grid">
+        <article class="note-card">
+          <h3>Core principles</h3>
+          <ul>
+            <li>Locard’s Exchange Principle</li>
+            <li>Individual vs class characteristics</li>
+            <li>Chain of custody and seals</li>
+          </ul>
+        </article>
+
+        <article class="note-card">
+          <h3>Evidence handling</h3>
+          <ul>
+            <li>Biological evidence: paper, not plastic</li>
+            <li>Trace evidence: clean tools, labelled packets</li>
+            <li>Digital: Faraday bags and logs</li>
+          </ul>
+        </article>
+
+        <article class="note-card">
+          <h3>Reports & testimony</h3>
+          <ul>
+            <li>Structure: introduction, method, results, opinion</li>
+            <li>Simple language for court</li>
+            <li>Common cross‑examination questions</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="container contact-layout">
+      <div class="contact-left">
+        <div class="section-heading left">
+          <h2>Request a feature or collab</h2>
+          <p>Use this slip if you want The Exhibit Chamber in your classroom, event, or project.</p>
+        </div>
+        <p class="contact-text">
+          Suggest new topics, exam‑oriented playlists, or case‑study style videos.
+          Responses here are a demo only; real contact should go through the YouTube channel.
+        </p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" type="text" required placeholder="Your name" />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" required placeholder="Share your idea, topic, or collaboration request..."></textarea>
+        </div>
+        <button type="submit" class="btn primary full">Submit request</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">The Exhibit Chamber</div>
+        <div class="footer-sub">Made as an unofficial learning companion site.</div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/@TheExhibitChamber/videos" target="_blank" rel="noopener">
+          YouTube channel
+        </a>
+        <a href="#hero">Back to desk ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-backdrop" id="videoModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-body">
+        <iframe
+          id="modalIframe"
+          src=""
+          title="The Exhibit Chamber video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
